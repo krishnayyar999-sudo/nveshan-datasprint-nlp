@@ -3,7 +3,7 @@
 
 **Developed by [Krish Nayyar](https://github.com/krishnayyar999-sudo) (`Team: krishnayyar999`)** | [LinkedIn](https://www.linkedin.com/in/krish-nayyar-071240420)
 
-[![Result](https://img.shields.io/badge/Result-Top%2015%20Finalist-gold)](./DATASPRINT-2.0-FINALIST.pdf)
+[![Result](https://img.shields.io/badge/Result-Top%2015%20Finalist-gold)](./DATASPRINT%202.0%20FINALIST.pdf)
 [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Executed%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 [![Macro-F1](https://img.shields.io/badge/Public%20LB%20Macro--F1-0.77858-brightgreen)](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -11,9 +11,9 @@
 ---
 
 ## 🔗 Quick Links & Competition Highlights
-- **Achievement:** **Top 15 Finalist (Round 2 Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**[cite: 4]
-- **Official Certificates:** [View Finalist Certificate (PDF)](./DATASPRINT-2.0-FINALIST.pdf)[cite: 4] | [View Participation Certificate (PDF)](./DATASPRINT-2.0-PARTICIPATION.pdf)[cite: 3]
-- **Live Kaggle Notebook (With Executed Outputs):** [View Notebook on Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
+- **Achievement:** **Top 15 Finalist (Round 2 Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**
+- **Official Certificates:** [View Finalist Certificate (PDF)](./DATASPRINT%202.0%20FINALIST.pdf) | [View Participation Certificate (PDF)](./DATASPRINT%202.0%20Participation.pdf)
+- **Solution Notebook:** [View in Repository (`notebookf20be6be07.ipynb`)](./notebookf20be6be07.ipynb) | [View Executed Run on Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 - **Best Public Leaderboard Score:** **`0.77858`** (Macro-F1 across 56 classes)
 - **Team Name:** `krishnayyar999`
 
@@ -40,11 +40,22 @@ To capture both surface-level transliteration patterns and deep cross-lingual se
 
 ---
 
+## 📂 Repository Structure
+```text
+nveshan-datasprint-nlp/
+├── notebookf20be6be07.ipynb           # Full end-to-end training, ensembling & inference notebook
+├── DATASPRINT 2.0 FINALIST.pdf        # Official Top 15 Finalist Certificate of Appreciation
+├── DATASPRINT 2.0 Participation.pdf   # Official Certificate of Participation
+└── README.md                          # Project documentation & architecture overview
+```
+
+---
+
 ## 🛠️ Tech Stack
 - **NLP & Deep Learning:** PyTorch, Hugging Face `transformers` (`XLM-RoBERTa-base`, `IndicBERTv2-MLM-only`)
 - **Classical ML & Feature Engineering:** Scikit-Learn (`TfidfVectorizer`, Word & Char-wb N-grams, Calibrated Linear Models)
 - **Optimization & Evaluation:** Stratified K-Fold Cross-Validation, Out-of-Fold Probability Ensembling, Threshold Tuning for Macro-F1
-- **Environment:** Python, Kaggle GPU Runtime
+- **Environment:** Python, Jupyter Notebook, Kaggle GPU Runtime
 
 ---
 
@@ -56,23 +67,21 @@ To capture both surface-level transliteration patterns and deep cross-lingual se
    cd nveshan-datasprint-nlp
    ```
 
-2. **Install dependencies:**
+2. **Install core dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install torch transformers scikit-learn pandas numpy jupyter
    ```
 
-3. **Run training & inference** (or inspect the full executed GPU run directly on **[Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)**):
+3. **Run the notebook** (or view the full executed GPU run directly on **[Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)**):
    ```bash
-   python train.py
-   python inference.py
+   jupyter notebook notebookf20be6be07.ipynb
    ```
-   *(Update the script filenames above if your repository uses a `.ipynb` notebook or different entry script names.)*
 
 ---
 
 ## 🏆 Recognition & Certificates
-- **[Certificate of Appreciation — Top 15 Finalist (NLP Track)](./DATASPRINT-2.0-FINALIST.pdf):** Selected for the final round of Data Sprint 2.0 (Nov 23–25, 2026), organized by Anveshan (Applied Research & AI/ML Club), NIE Mysuru.[cite: 4]
-- **[Certificate of Participation — Data Sprint 2.0](./DATASPRINT-2.0-PARTICIPATION.pdf):** Awarded for competing in Data Sprint 2.0 (Nov 23–25, 2026), issued via CertGen.[cite: 3]
+- **[Certificate of Appreciation — Top 15 Finalist (NLP Track)](./DATASPRINT%202.0%20FINALIST.pdf):** Selected for the final round of Data Sprint 2.0 (Nov 23–25, 2026), organized by Anveshan (Applied Research & AI/ML Club), NIE Mysuru.
+- **[Certificate of Participation — Data Sprint 2.0](./DATASPRINT%202.0%20Participation.pdf):** Awarded for competing in Data Sprint 2.0 (Nov 23–25, 2026), issued via CertGen.
 
 ---
 
