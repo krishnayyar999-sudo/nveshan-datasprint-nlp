@@ -11,7 +11,7 @@
 ---
 
 ## 🔗 Quick Links & Competition Highlights
-- **Achievement:** **Top 15 Finalist (Round 2 Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**
+- **Achievement:** **Top 15 Finalist (Final Round Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**
 - **Verified Credentials:** Issued Certificate of Appreciation (Final Round Selection) & Certificate of Participation via CertGen (`certgen.app`)[cite: 5, 6]
 - **Live Kaggle Notebook (With Executed Outputs):** [View Notebook on Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 - **Best Public Leaderboard Score:** **`0.77858`** (Macro-F1 across 56 classes)
