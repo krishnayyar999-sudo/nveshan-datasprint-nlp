@@ -3,7 +3,7 @@
 
 **Developed by [Krish Nayyar](https://github.com/krishnayyar999-sudo) (`Team: krishnayyar999`)** | [LinkedIn](https://www.linkedin.com/in/krish-nayyar-071240420)
 
-[![Result](https://img.shields.io/badge/Result-Top%2015%20Finalist-gold)](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
+[![Result](https://img.shields.io/badge/Result-Top%2015%20Finalist-gold)](./DATASPRINT-2.0-FINALIST.pdf)
 [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Executed%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 [![Macro-F1](https://img.shields.io/badge/Public%20LB%20Macro--F1-0.77858-brightgreen)](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -11,8 +11,8 @@
 ---
 
 ## 🔗 Quick Links & Competition Highlights
-- **Achievement:** **Top 15 Finalist (Final Round Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**
-- **Verified Credentials:** Issued Certificate of Appreciation (Final Round Selection) & Certificate of Participation via CertGen (`certgen.app`)[cite: 5, 6]
+- **Achievement:** **Top 15 Finalist (Round 2 Shortlist)** — Data Sprint 2.0 (Nov 23–25, 2026), organized by **Anveshan (Applied Research & AI/ML Club), NIE Mysuru**[cite: 4]
+- **Official Certificates:** [View Finalist Certificate (PDF)](./DATASPRINT-2.0-FINALIST.pdf)[cite: 4] | [View Participation Certificate (PDF)](./DATASPRINT-2.0-PARTICIPATION.pdf)[cite: 3]
 - **Live Kaggle Notebook (With Executed Outputs):** [View Notebook on Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)
 - **Best Public Leaderboard Score:** **`0.77858`** (Macro-F1 across 56 classes)
 - **Team Name:** `krishnayyar999`
@@ -54,3 +54,30 @@ To capture both surface-level transliteration patterns and deep cross-lingual se
    ```bash
    git clone [https://github.com/krishnayyar999-sudo/nveshan-datasprint-nlp.git](https://github.com/krishnayyar999-sudo/nveshan-datasprint-nlp.git)
    cd nveshan-datasprint-nlp
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run training & inference** (or inspect the full executed GPU run directly on **[Kaggle](https://www.kaggle.com/code/krishnayyar27/notebookf20be6be07)**):
+   ```bash
+   python train.py
+   python inference.py
+   ```
+   *(Update the script filenames above if your repository uses a `.ipynb` notebook or different entry script names.)*
+
+---
+
+## 🏆 Recognition & Certificates
+- **[Certificate of Appreciation — Top 15 Finalist (NLP Track)](./DATASPRINT-2.0-FINALIST.pdf):** Selected for the final round of Data Sprint 2.0 (Nov 23–25, 2026), organized by Anveshan (Applied Research & AI/ML Club), NIE Mysuru.[cite: 4]
+- **[Certificate of Participation — Data Sprint 2.0](./DATASPRINT-2.0-PARTICIPATION.pdf):** Awarded for competing in Data Sprint 2.0 (Nov 23–25, 2026), issued via CertGen.[cite: 3]
+
+---
+
+## 👤 Author
+**Krish Nayyar**  
+B.Tech in Computer Science & Engineering ('29) — Guru Nanak Dev University, Amritsar  
+- **GitHub:** [github.com/krishnayyar999-sudo](https://github.com/krishnayyar999-sudo)  
+- **LinkedIn:** [linkedin.com/in/krish-nayyar-071240420](https://www.linkedin.com/in/krish-nayyar-071240420)
